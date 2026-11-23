@@ -30,7 +30,7 @@
               src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1100&q=85"
               alt="Foto interior kamar kos">
             <div class="thumbs">
-              <button class="thumb active" data-image="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1100&q=85"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=220&q=80" alt="Kamar tidur"></button>
+              <button class="thumb active" data-image="d:\kelompok kopas\TUGAS\kamar\WhatsApp Image 2026-11-23 at 12.34.44.jpeg"><img src="d:\kelompok kopas\TUGAS\kamar\WhatsApp Image 2026-11-23 at 12.34.44.jpeggit pull --rebase" alt="Kamar tidur"></button>
               <button class="thumb" data-image="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1100&q=85"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=220&q=80" alt="Interior kamar"></button>
               <button class="thumb" data-image="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=220&q=80" alt="Sudut kamar"></button>
               <button class="thumb" data-image="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1100&q=85"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=220&q=80" alt="Tempat tidur"></button>
