@@ -60,7 +60,7 @@ document.getElementById('kirim').onclick = function () {
 
     // VALIDASI ULASAN
     if (pesan.trim() == '') {
-        error.innerHTML = 'Ulasan belum diisi!';
+        error.innerHTML = 'Pesan belum diisi!';
         return;
     }
 
