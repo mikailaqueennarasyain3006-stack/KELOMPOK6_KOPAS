@@ -1,0 +1,720 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #6653c9;
+    --dark-purple: #40327f;
+    --light-purple: #f1edff;
+    --text: #292641;
+    --muted: #77758a;
+    --border: #eeebf7;
+}
+
+body {
+    margin: 0;
+    background: #f8f7fd;
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+.navbar {
+     width: 100%;
+    height: 66px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3%;
+    box-shadow: 0 2px 10px rgba(50, 40, 100, .05);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--dark-purple);
+    white-space: nowrap;
+}
+
+.brand-icon {
+    font-size: 25px;
+    color: var(--purple);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    white-space: nowrap;
+}
+
+.menu a {
+    font-size: 13px;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: var(--purple);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-box {
+    width: 185px;
+    height: 36px;
+    border: 1px solid #e8e3f5;
+    background: #faf9ff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 7px;
+}
+
+.search-box span {
+    font-size: 20px;
+    color: var(--purple);
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+}
+
+.profile-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #e9e3ff;
+    color: var(--purple);
+    font-size: 19px;
+}
+
+/* CONTAINER */
+.container {
+    width: 96%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 18px 10px 35px;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.breadcrumb strong {
+    color: var(--text);
+}
+
+/* KARTU DETAIL */
+.detail-card {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 28px;
+    padding: 25px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 4px 18px #40327f0a;
+}
+
+.left-content {
+    width: 100%;
+    min-width: 0;
+}
+.right-content {
+    width: 100%;
+    min-width: 0;
+}
+
+/* GALERI FOTO */
+.gallery {
+    width: 100%;
+}
+
+.main-image-box {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 0;
+}
+.main-photo[src*="kamar_mandi"],
+.thumbnail img[src*="kamar_mandi"] {
+    object-position: center 75%;
+}
+
+
+.main-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+}
+
+.thumbnail-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.thumbnail.active {
+    border-color: var(--purple);
+}
+
+.thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FASILITAS */
+.facilities-section {
+    margin-top: 25px;
+}
+
+.facilities-section h2,
+.description h2 {
+    font-size: 19px;
+    margin: 0 0 12px;
+    color: var(--dark-purple);
+}
+
+.facility-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.facility-item {
+    min-height: 85px;
+    background: #f5f1ff;
+    border: 1px solid #eee8ff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    text-align: center;
+}
+
+.facility-item span {
+    color: var(--purple);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.facility-item p {
+    font-size: 12px;
+    margin: 7px 0 0;
+}
+
+/* DESKRIPSI */
+.description {
+    margin-top: 25px;
+}
+
+.description p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #656378;
+    margin: 7px 0;
+}
+
+/* INFORMASI KAMAR */
+.room-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.room-heading h1 {
+    font-size: 27px;
+    margin: 0;
+    color: var(--text);
+}
+
+.discount-badge {
+    background: var(--purple);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 18px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.price-area {
+    margin-bottom: 15px;
+}
+
+.current-price {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--dark-purple);
+}
+
+.current-price small {
+    font-size: 13px;
+    font-weight: normal;
+    color: var(--muted);
+}
+
+.old-price {
+    font-size: 12px;
+    color: #aaa6b4;
+    text-decoration: line-through;
+    margin-top: 5px;
+}
+
+/* SPESIFIKASI KAMAR */
+.room-specs {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 25px;
+    display: grid;
+    gap: 13px;
+}
+
+.room-specs li {
+    font-size: 14px;
+    color: #55536a;
+}
+
+.room-specs span {
+    display: inline-block;
+    width: 28px;
+    color: var(--purple);
+    font-weight: bold;
+}
+
+/* BOOKING */
+.booking-section h2 {
+    font-size: 16px;
+    margin: 0 0 15px;
+}
+
+.duration-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+.duration-btn {
+    width: 100%;
+    min-height: 58px;
+    background: #f3efff;
+    border: 1px solid #eee8ff;
+    border-radius: 11px;
+    color: var(--dark-purple);
+    cursor: pointer;
+    font-size: 13px;
+    padding: 10px 6px;
+}
+
+.duration-btn small {
+    display: block;
+    color: #d44e83;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.duration-btn.active {
+    border: 2px solid var(--purple);
+    background: #eae3ff;
+    font-weight: bold;
+}
+
+/* KOTAK DISKON */
+.discount-box {
+    width: 100%;
+    min-height: 85px;
+    background: #eee9ff;
+    border: 1px solid #e8e0ff;
+    border-radius: 11px;
+    margin-top: 18px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.discount-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: var(--purple);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    font-weight: bold;
+    transform: rotate(-10deg);
+}
+
+.discount-box p {
+    margin: 0 0 5px;
+    font-size: 13px;
+}
+
+.discount-box h3 {
+    margin: 0;
+    font-size: 19px;
+    color: var(--dark-purple);
+}
+
+.discount-box h3 small {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.discount-box span {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* TOMBOL BOOKING */
+.booking-button {
+    width: 100%;
+    height: 50px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(90deg, #6653c9, #765bdd);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 8px #6653c933;
+}
+
+.booking-button:hover {
+    background: #5140ae;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+    .container {
+        width: 96%;
+    }
+
+    .detail-card {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .main-image-box {
+        height: 300px;
+    }
+
+    .facility-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .duration-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 12px 16px;
+        gap: 12px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-right {
+        margin-left: auto;
+    }
+
+    .container {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .detail-card {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 15px;
+    }
+
+    .main-image-box {
+        height: 320px;
+    }
+
+    .room-heading h1 {
+        font-size: 23px;
+    }
+
+    .facility-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .duration-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-box {
+        width: 125px;
+    }
+}
+
+@media (max-width: 400px) {
+    .main-image-box {
+        height: 250px;
+    }
+
+    .thumbnail {
+        height: 55px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+}
+/* Memperpanjang tampilan detail kamar */
+.detail-card {
+    min-height: 560px;
+    padding-top: 20px;
+    padding-bottom: 25px;
+}
+
+/* Memperbesar foto utama sedikit */
+.main-image-box {
+    height: 235px;
+}
+
+/* Memperbesar foto kecil */
+.thumbnail {
+    height: 50px;
+}
+
+/* Memberi ruang lebih pada fasilitas */
+.facility-item {
+    min-height: 65px;
+}
+
+/* Menambah jarak deskripsi */
+.description {
+    margin-top: 17px;
+}
+
+.description p {
+    line-height: 1.8;
+}
+
+/* Menambah jarak bagian booking */
+.room-specs {
+    margin-top: 15px;
+    margin-bottom: 18px;
+}
+
+.discount-box {
+    min-height: 70px;
+}
+
+.booking-button {
+    width: 100%;
+    height: 43px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #349BD0;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 8px #349BD033;
+}
+
+.booking-button:hover {
+    background: #2586B8;
+}
+
+/* TEMA BIRU DETAIL KAMAR */
+:root {
+    --purple: #349BD0;
+    --dark-purple: #286B89;
+    --light-purple: #E8F5FC;
+    --text: #294B5A;
+    --muted: #718B98;
+    --border: #D5E8EF;
+}
+
+body {
+    background: #F2FAFC;
+}
+
+.navbar {
+    background: #FFFFFF;
+}
+
+.brand,
+.brand-icon {
+    color: #349BD0;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #349BD0;
+}
+
+.search-box {
+    background: #F5FBFD;
+    border-color: #D5E8EF;
+}
+
+.search-box span {
+    color: #349BD0;
+}
+
+.profile-icon {
+    background: #E0F1F8;
+    color: #349BD0;
+}
+
+.detail-card {
+    border-color: #D5E8EF;
+}
+
+.thumbnail.active {
+    border-color: #349BD0;
+}
+
+.facility-item {
+    background: #E8F5FC;
+    border-color: #D5E8EF;
+}
+
+.facility-item span {
+    color: #349BD0;
+}
+
+.facilities-section h2,
+.description h2,
+.room-heading h1,
+.current-price {
+    color: #286B89;
+}
+
+.discount-badge {
+    background: #349BD0;
+}
+
+.room-specs span {
+    color: #349BD0;
+}
+
+.duration-btn {
+    background: #E8F5FC;
+    border-color: #D5E8EF;
+    color: #286B89;
+}
+
+.duration-btn.active {
+    background: #D5EDF8;
+    border-color: #349BD0;
+}
+
+.discount-box {
+    background: #E2F2F9;
+    border-color: #D5E8EF;
+}
+
+.discount-icon {
+    background: #349BD0;
+}
+
+.booking-button {
+    background: #349BD0;
+    box-shadow: 0 3px 8px #349BD033;
+}
+
+.booking-button:hover {
+    background: #2586B8;
+}
+.pengumuman-kos {
+    margin: 25px 3%;
+    padding: 22px 25px;
+    background: #EAF5FC;
+    border-left: 5px solid #287FA9;
+    border-radius: 12px;
+}
+
+.judul-pengumuman {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #21618C;
+    margin-bottom: 12px;
+}
+
+.judul-pengumuman h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.isi-pengumuman {
+    color: #34495E;
+    line-height: 1.8;
+    white-space: normal;
+}
+
+

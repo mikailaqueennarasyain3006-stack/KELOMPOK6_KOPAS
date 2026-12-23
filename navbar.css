@@ -1,0 +1,124 @@
+/* Navbar seragam Kos Buk Yen */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px 48px;
+    background: #ffffff;
+    border-bottom: 1px solid #eef2f7;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.navbar .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2b8bc2;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.navbar .brand-icon {
+    font-size: 22px;
+    line-height: 1;
+    color: #36a2dc;
+}
+
+.navbar .menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar .menu a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #4b5563;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.15s ease;
+}
+
+.navbar .menu a:hover {
+    color: #2b8bc2;
+}
+
+.navbar .menu a.active {
+    color: #2b8bc2;
+    font-weight: 700;
+}
+
+.navbar .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.navbar .nav-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    border: 1px solid #dce4ee;
+    border-radius: 999px;
+    padding: 7px 16px;
+    width: 240px;
+    margin: 0;
+}
+
+.navbar .nav-search span {
+    color: #36a2dc;
+    font-size: 15px;
+    line-height: 1;
+}
+
+.navbar .nav-search input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 13.5px;
+    color: #374151;
+}
+
+.navbar .nav-search input::placeholder {
+    color: #9ca3af;
+}
+
+.navbar .profile-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #ecebf8;
+    color: #2b8bc2;
+    font-size: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 12px 20px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .navbar .menu {
+        gap: 16px;
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding-top: 6px;
+    }
+
+    .navbar .nav-search {
+        width: 170px;
+    }
+}

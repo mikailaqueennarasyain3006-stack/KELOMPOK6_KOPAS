@@ -1,0 +1,223 @@
+/* Samakan dasar navbar & tata letak dengan halaman Beranda */
+@import url("../style.css?v=20");
+
+body {
+    background: #f4f8fc;
+    color: #1f2937;
+}
+
+/* Samakan lebar & proporsi navbar seperti di Beranda */
+.navbar {
+    padding: 16px 48px;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1d74a8;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu a {
+    font-size: 13px; 
+    font-weight: 500;
+    margin: 0 14px;
+    text-decoration: none;
+    color: #374151;
+}
+
+.menu a:hover {
+    color: #1d74a8;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-search {
+    display: flex;
+    align-items: center;
+    background: #f1f5f9;
+    padding: 8px 16px;
+    border-radius: 999px;
+    min-width: 240px;
+}
+
+.nav-search input {
+    border: none;
+    background: transparent;
+    outline: none;
+    margin-left: 8px;
+    font-size: 14px;
+    width: 100%;
+}
+
+.profile-icon {
+    color: #2b8bc2;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+/* Perlebar container agar sejajar dengan Beranda */
+.container {
+    width: 94%;
+    max-width: 1380px;
+    margin: 28px auto;
+    padding: 0 12px;
+}
+
+.promo-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 44px; /* sebelumnya 28px */
+}
+
+.promo-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.promo-banner h1 {
+    margin: 0;
+}
+.promo-banner p {
+    margin: 0;
+}
+
+/* Grid kartu dibuat lebih lebar & proporsional */
+.promo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 8px;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 1100px) {
+    .promo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .promo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 14px 48px;
+    }
+}
+
+.promo-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-img-wrap {
+    position: relative;
+}
+
+.promo-img-wrap img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.badge-diskon {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #2b8bc2;
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.promo-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.promo-body h3 {
+    color: #1d74a8;
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.old-price {
+    font-size: 13px;
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.new-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1d74a8;
+    margin-bottom: 16px;
+}
+
+.btn-detail {
+    margin-top: auto;
+    display: block;
+    text-align: center;
+    background: #2b8bc2;
+    color: #ffffff;
+    padding: 11px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-detail:hover {
+    background: #1d74a8;
+}
+
+.terms-box {
+    background: #ffffff;
+    padding: 26px 30px;
+    border-radius: 16px;
+    border-left: 5px solid #2b8bc2;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.terms-box h2 {
+    color: #1d74a8;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.terms-box ul {
+    padding-left: 20px;
+    line-height: 1.85;
+}
+
+.empty-msg {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+}

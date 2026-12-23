@@ -1,191 +1,337 @@
 <?php
-// Data kamar sementara. Nantinya dapat diganti dengan data dari database MySQL.
 $daftar_kos = [
     [
         "nama" => "Kamar 1",
-        "harga" => "5.000.000   ",
-        "foto" => "images/kamar1.jpeg",
-        "status" => "Tersedia"
+        "harga" => "750.000",
+        "harga_asli" => "937.500",
+        "diskon" => "20%",
+        "gambar" => "images/kamar1.jpeg",
+        "fasilitas" => ["Kamar Mandi Dalam", "AC"]
     ],
     [
         "nama" => "Kamar 2",
-        "harga" => "5.000.000",
-        "foto" => "images/kamar2.jpeg",
-        "status" => "Tersedia"
+        "harga" => "750.000",
+        "harga_asli" => "882.000",
+        "diskon" => "15%",
+        "gambar" => "images/kamar2.jpeg?v=2",
+        "fasilitas" => ["Kamar Mandi Dalam", "WiFi"]
     ],
     [
         "nama" => "Kamar 3",
-        "harga" => "5.000.000",
-        "foto" => "images/kamar3.jpeg",
-        "status" => "Tersedia"
+        "harga" => "750.000",
+        "harga_asli" => "833.000",
+        "diskon" => "10%",
+        "gambar" => "images/kamar3.jpeg",
+        "fasilitas" => ["Kamar Mandi Dalam", "AC"]
     ],
     [
         "nama" => "Kamar 4",
-        "harga" => "5.000.000",
-        "foto" => "images/kamar4.jpeg",
-        "status" => "Tersedia"
+        "harga" => "750.000",
+        "harga_asli" => "",
+        "diskon" => "",
+        "gambar" => "images/kamar4.jpg",
+        "fasilitas" => ["Kamar Mandi Dalam", "WiFi"]
+    ],
+    [
+        "nama" => "Kamar 5",
+        "harga" => "800.000",
+        "harga_asli" => "1.000.000",
+        "diskon" => "20%",
+        "gambar" => "images/kamar1.jpeg",
+        "fasilitas" => ["Kamar Mandi Dalam", "AC", "WiFi"]
+    ],
+    [
+        "nama" => "Kamar 6",
+        "harga" => "850.000",
+        "harga_asli" => "",
+        "diskon" => "",
+        "gambar" => "images/kamar2.jpeg?v=2",
+        "fasilitas" => ["Kamar Mandi Dalam", "WiFi"]
+    ],
+    [
+        "nama" => "Kamar 7",
+        "harga" => "700.000",
+        "harga_asli" => "777.778",
+        "diskon" => "10%",
+        "gambar" => "images/kamar3.jpeg",
+        "fasilitas" => ["Kamar Mandi Dalam", "AC"]
+    ],
+    [
+        "nama" => "Kamar 8",
+        "harga" => "900.000",
+        "harga_asli" => "",
+        "diskon" => "",
+        "gambar" => "images/kamar4.jpg",
+        "fasilitas" => ["Kamar Mandi Dalam", "AC", "WiFi"]
     ]
 ];
 
-$cari = isset($_GET['cari']) ? trim($_GET['cari']) : '';
-$hasil_kos = $daftar_kos;
-
-if ($cari !== '') {
-    $hasil_kos = array_filter($daftar_kos, function ($item) use ($cari) {
-        return stripos($item['nama'], $cari) !== false
-            || stripos($item['status'], $cari) !== false
-            || stripos($item['harga'], $cari) !== false;
-    });
-}
+$cari = strtolower(trim($_GET['cari'] ?? ''));
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda | Kos Buk Yen</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Beranda - Kos Buk Yen</title>
+    <link rel="stylesheet" href="style.css?v=23">
+    <link rel="stylesheet" href="navbar.css?v=1">
+
 </head>
+
 <body>
-    <div class="container">
-        <!-- NAVBAR -->
-        <header class="navbar">
-            <a href="index.php" class="logo">
-                <span class="logo-icon">⌂</span>
-                <span>Kos Buk Yen</span>
-            </a>
 
-            <nav class="menu">
-                <a href="index.php" class="active">Beranda</a>
-                <a href="informasi_kos.php">Informasi Kos</a>
-                <a href="testimoni.php">Testimoni</a>
-                <a href="login.php">Login</a>
-            </nav>
+<?php include __DIR__ . '/navbar.php'; ?>
 
-            <form class="search-top" action="index.php#kos-tersedia" method="GET">
-                <span>⌕</span>
-                <input type="text" name="cari" value="<?= htmlspecialchars($cari); ?>" placeholder="Cari kos...">
-            </form>
+<main class="container">
 
-            <a href="login.php" class="profile-icon" aria-label="Login">●</a>
-        </header>
+    <!-- BANNER DAN PROMO -->
+    <div class="top-highlight">
 
-        <!-- BANNER BERANDA -->
-        
-<!-- BANNER BERANDA -->
-<section class="hero">
+        <!-- BANNER UTAMA -->
+        <section class="hero">
 
-    <div class="hero-content">
-        <h1>Temukan Kos Impianmu<br>di Kos Buk Yen</h1>
+            <div class="hero-content">
 
-        <p>
-            Kos nyaman, aman, dan strategis dengan fasilitas lengkap untuk kebutuhanmu.
-        </p>
+                <h1>
+                    Temukan Kos Impianmu<br>
+                    di Kos Buk Yen
+                </h1>
 
-        <form class="search-main" action="index.php#kos-tersedia" method="GET">
-            <span>⌕</span>
-            <input type="text" name="cari" value="<?= htmlspecialchars($cari); ?>"
-                placeholder="Cari lokasi atau nama kos...">
-            <button type="submit">Cari</button>
-        </form>
-        <p id="pesan-cari"></p>
-    </div>
+                <p>
+                    Kos nyaman, aman, dan strategis dengan fasilitas lengkap
+                    untuk kebutuhanmu.
+                </p>
 
+                <form action="index.php#kos-tersedia" method="get"
+                      class="hero-search">
 
+                    <span>⌕</span>
 
-<div class="hero-image">
-    <svg viewBox="0 0 550 350" width="100%">
-        <!-- Atap -->
-        <path d="M100 150 L275 35 L450 150"
-              fill="none" stroke="#5545A5"
-              stroke-width="12" stroke-linecap="round"/>
+                    <input type="text" name="cari"
+                           placeholder="Cari kamar, lokasi, atau harga..."
+                           value="<?= htmlspecialchars($_GET['cari'] ?? '') ?>">
 
-        <!-- Dinding rumah -->
-        <path d="M125 140 L275 55 L425 140
-                 V285 H125 Z"
-              fill="white" stroke="#5545A5"
-              stroke-width="8"/>
+                    <button type="submit">Cari</button>
 
-        <!-- Jendela kiri -->
-        <rect x="165" y="165" width="60" height="65"
-              fill="#B8D9F5" stroke="#5545A5"
-              stroke-width="6" rx="4"/>
-        <path d="M195 165 V230 M165 198 H225"
-              stroke="#5545A5" stroke-width="5"/>
+                </form>
 
-        <!-- Jendela kanan -->
-        <rect x="325" y="165" width="60" height="65"
-              fill="#B8D9F5" stroke="#5545A5"
-              stroke-width="6" rx="4"/>
-        <path d="M355 165 V230 M325 198 H385"
-              stroke="#5545A5" stroke-width="5"/>
-
-        <!-- Pintu -->
-        <rect x="245" y="185" width="60" height="100"
-              fill="#EABD7C" stroke="#5545A5"
-              stroke-width="5" rx="4"/>
-        <circle cx="290" cy="240" r="5"
-                fill="#5545A5"/>
-
-        <!-- Cerobong -->
-        <rect x="355" y="55" width="30" height="65"
-              fill="#B6A7ED" stroke="#5545A5"
-              stroke-width="5"/>
-
-        <!-- Dasar rumah -->
-        <path d="M70 295 H480"
-              stroke="#5545A5" stroke-width="6"
-              stroke-linecap="round"/>
-
-        <!-- Hiasan hati -->
-        <path d="M450 65 C425 35 390 65 450 110
-                 C510 65 475 35 450 65"
-              fill="none" stroke="#8A79D9"
-              stroke-width="5"/>
-    </svg>
-</div>
-
-
-</section>
-
-
-        <!-- DAFTAR KOS -->
-        <section class="kos-section" id="kos-tersedia">
-            <div class="section-heading">
-                <h2>Kos Tersedia</h2>
-                <a href="informasi_kos.php" class="lihat-semua">Lihat Semua &rarr;</a>
             </div>
 
-            <div class="kos-grid">
-                <?php if (!empty($hasil_kos)) : ?>
-                    <?php foreach ($hasil_kos as $kos) : ?>
-                        <article class="kos-card">
-                            <div class="kos-photo">
-                                <img src="<?= htmlspecialchars($kos['foto']); ?>" alt="<?= htmlspecialchars($kos['nama']); ?>">
-                                <span class="status"><?= htmlspecialchars($kos['status']); ?></span>
-                            </div>
 
-                            <div class="kos-info">
-                                <h3><?= htmlspecialchars($kos['nama']); ?></h3>
-                                <p class="harga">Rp <?= htmlspecialchars($kos['harga']); ?> <span>/bulan</span></p>
+            <!-- ILUSTRASI RUMAH -->
+            <div class="hero-decoration">
 
-                                <p class="fasilitas"><span>▣</span> 1 Ranjang</p>
-                                <p class="fasilitas"><span>♨</span> Kamar Mandi Dalam</p>
+                <div class="hero-caption">
+                    Rumah kedua<br>
+                    untuk cerita baru
+                </div>
 
-                                <a href="detail_kos.php" class="btn-detail">Lihat Detail</a>
-                            </div>
-                        </article>
-                    <?php endforeach; ?>
-                <?php else : ?>
-                    <p>Kos dengan kata kunci "<?= htmlspecialchars($cari); ?>" tidak ditemukan.</p>
-                <?php endif; ?>
+                <div class="sparkle sparkle-one">✧</div>
+                <div class="sparkle sparkle-two">♡</div>
+
+                <div class="house">
+
+                    <div class="roof"></div>
+
+                    <div class="house-body">
+
+                        <div class="window window-left"></div>
+                        <div class="window window-right"></div>
+                        <div class="door"></div>
+
+                    </div>
+
+                    <div class="tree tree-left"><i></i></div>
+                    <div class="tree tree-right"><i></i></div>
+
+                    <div class="ground"></div>
+
+                </div>
+
             </div>
+
         </section>
 
-        <footer>
-            <p>© <?= date("Y"); ?> Kos Buk Yen. Temukan tempat tinggal nyamanmu.</p>
-        </footer>
+
+        <!-- PROMO DAN KEUNGGULAN -->
+        <section class="benefit-row">
+
+            <div class="promo-banner">
+
+                <div class="promo-icon">%</div>
+
+                <div class="promo-text">
+                    <strong>Diskon Spesial!</strong>
+                    <span>Sewa 3 bulan dapat potongan hingga 20%</span>
+                </div>
+                
+                <a href="promo/promo.php" class="promo-button">
+                    Lihat Promo →
+                </a>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="benefit-icon">✦</div>
+                <span>Aman & Nyaman</span>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="benefit-icon">⌁</div>
+                <span>WiFi Gratis</span>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="benefit-icon">◷</div>
+                <span>Pelayanan 24 Jam</span>
+
+            </div>
+
+        </section>
+
     </div>
-    <script src="js/beranda.js"></script>
+
+
+    <!-- DAFTAR KAMAR -->
+    <section class="room-section" id="kos-tersedia">
+
+        <div class="section-heading">
+
+            <h2>Kos Tersedia</h2>
+
+            <a href="informasi_kos.php">
+                Lihat Semua →
+            </a>
+
+        </div>
+
+
+        <!-- KAMAR SCROLL KE SAMPING -->
+        <div class="room-grid">
+
+            <?php
+            $jumlah_ditemukan = 0;
+
+            foreach ($daftar_kos as $nomor => $kos):
+
+                $teks_kos = strtolower(
+                    $kos['nama'] . ' ' . implode(' ', $kos['fasilitas'])
+                );
+
+                if ($cari !== '' && strpos($teks_kos, $cari) === false) {
+                    continue;
+                }
+
+                $jumlah_ditemukan++;
+            ?>
+
+            <article class="room-card">
+
+                <div class="room-image">
+
+                    <img src="<?= htmlspecialchars($kos['gambar']) ?>"
+                         alt="<?= htmlspecialchars($kos['nama']) ?>">
+
+                    <?php if ($kos['diskon'] !== ''): ?>
+
+                        <span class="discount">
+                            Diskon <?= htmlspecialchars($kos['diskon']) ?>
+                        </span>
+
+                    <?php endif; ?>
+
+                </div>
+
+
+                <div class="room-content">
+
+                    <h3><?= htmlspecialchars($kos['nama']) ?></h3>
+
+
+                    <?php if ($kos['harga_asli'] !== ''): ?>
+
+                        <p class="old-price">
+                            Rp<?= htmlspecialchars($kos['harga_asli']) ?>/bulan
+                        </p>
+
+                    <?php else: ?>
+
+                        <p class="old-price empty-price">
+                            &nbsp;
+                        </p>
+
+                    <?php endif; ?>
+
+
+                    <p class="room-price">
+
+                        Rp<?= htmlspecialchars($kos['harga']) ?>
+
+                        <small>/bulan</small>
+
+                    </p>
+
+
+                    <div class="room-facilities">
+
+                        <?php foreach ($kos['fasilitas'] as $fasilitas): ?>
+
+                            <span>
+
+                                <?php
+                                if ($fasilitas === "AC") {
+                                    echo "❄";
+                                } elseif ($fasilitas === "WiFi") {
+                                    echo "⌁";
+                                } else {
+                                    echo "♧";
+                                }
+                                ?>
+
+                                <?= htmlspecialchars($fasilitas) ?>
+
+                            </span>
+
+                        <?php endforeach; ?>
+
+                    </div>
+
+
+                    <a href="detail_kos/detail_kos.php?kamar=<?= $nomor ?>"
+                       class="detail-button">
+                        Lihat Detail
+                    </a>
+
+                </div>
+
+            </article>
+
+            <?php endforeach; ?>
+
+
+            <?php if ($jumlah_ditemukan === 0): ?>
+
+                <p class="no-result">
+                    Kamar yang kamu cari tidak ditemukan.
+                </p>
+
+            <?php endif; ?>
+
+        </div>
+
+    </section>
+
+</main>
+
 </body>
 </html>
