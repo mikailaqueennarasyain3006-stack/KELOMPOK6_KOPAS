@@ -1,4 +1,4 @@
-# Daily Scrum — Sprint 02
+# Daily Scrum — Sprint 01
 
 - **Kelompok** · [Kode atau nama kelompok]
 - **Periode sprint** · [Tanggal mulai – selesai]
