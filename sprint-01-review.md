@@ -1,17 +1,21 @@
 # Sprint Review — Sprint [01]
 
-- **Tim** · [Nama tim]
+- **Tim** · [Kelompok 6 – Kos Buk Yen]
 - **Periode sprint** · [Tanggal mulai – selesai]
 - **Tanggal review** · [Tanggal]
-- **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
-- **Sprint Goal** · [Tujuan sprint]
-- **Hasil Sprint Goal** · [Tercapai / belum tercapai, beserta alasannya]
+- **Peserta** · [Zakia Salsabila – Scrum Master, Mikaila – Product Owner, Osha Alsra – Development Team, Yogi Tri Utomo – Development Team]
+- **Sprint Goal** · [Mengembangkan Sistem Informasi Kos Buk Yen dengan menyediakan informasi kamar kos serta fitur pengelolaan data kamar oleh admin.]
+- **Hasil Sprint Goal** · [Tercapai. Kelompok telah mengembangkan halaman informasi kos dan fitur pengelolaan data kamar, termasuk tambah, edit, dan hapus data kamar.]
 
 ## Hasil yang ditinjau
 
 | PBI | Skenario atau hasil yang ditinjau | Status | Bukti |
 | --- | --- | --- | --- |
-| [ID PBI] | [Apa yang ditunjukkan atau diperiksa] | [Done / Belum Done] | [PR, demo, atau hasil pengujian] |
+| [US10001] | [Menampilkan halaman informasi dan detail kamar kos] | [Done] | [PR, demo, atau hasil pengujian] |
+| [US30001] | [Menambahkan data kamar kos] | [Done] | [PR, demo, atau hasil pengujian] |
+| [US30003] | [Mengubah data kamar kos yang sudah tersimpan] | [Done] | [PR, demo, atau hasil pengujian] |
+| [US30005] | [Menghapus data kamar kos] | [Done] | [PR, demo, atau hasil pengujian] |
+
 
 ## Masukan dan keputusan backlog
 
