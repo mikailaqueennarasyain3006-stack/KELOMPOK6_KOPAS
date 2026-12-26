@@ -1,0 +1,214 @@
+
+/* JUDUL HALAMAN */
+.judul-halaman {
+    margin-bottom: 25px;
+}
+
+.judul-halaman h2 {
+    color: #263449;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.judul-halaman p {
+    color: #718096;
+    font-size: 15px;
+}
+
+/* KARTU FORM DAN TABEL */
+.kartu-transaksi,
+.tabel-transaksi {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.kartu-transaksi h3,
+.tabel-transaksi h3 {
+    color: #263449;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* FORM */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #263449;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce3ea;
+    border-radius: 10px;
+    background: #f8f8fc;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #329BD0;
+}
+
+/* TOMBOL */
+.tombol-form {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.btn-simpan,
+.btn-batal {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-simpan {
+    background: #329BD0;
+    color: white;
+}
+
+.btn-simpan:hover {
+    background: #21618C;
+}
+
+.btn-batal {
+    background: #e5e7eb;
+    color: #34495e;
+}
+
+/* ALERT */
+.alert-transaksi {
+    background: #e0f3fa;
+    color: #176b8f;
+    padding: 14px 18px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.alert-error {
+    background: #fdeaea;
+    color: #b42318;
+}
+
+/* TABEL */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-transaksi table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+.tabel-transaksi th {
+    background: #e0f3fa;
+    color: #176b8f;
+    padding: 15px 12px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.tabel-transaksi td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #edf0f2;
+    font-size: 13px;
+    color: #34495e;
+}
+
+.tabel-transaksi tr:hover {
+    background: #f8fbfd;
+}
+
+/* STATUS */
+.status-transaksi {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-transaksi.lunas {
+    background: #d9f5e5;
+    color: #16834a;
+}
+
+.status-transaksi.belum {
+    background: #fff0d6;
+    color: #b7791f;
+}
+
+/* AKSI */
+.aksi-transaksi {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.aksi-transaksi form {
+    margin: 0;
+}
+
+.btn-edit,
+.btn-hapus {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-edit {
+    background: #e0f3fa;
+    color: #176b8f;
+}
+
+.btn-hapus {
+    background: #fdeaea;
+    color: #d93025;
+}
+
+.data-kosong {
+    text-align: center;
+    padding: 25px !important;
+    color: #718096 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kartu-transaksi,
+    .tabel-transaksi {
+        padding: 18px;
+    }
+}

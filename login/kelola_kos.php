@@ -1,9 +1,8 @@
-
 <?php
 ob_start();
 
 $halaman = 'kelola';
-$judul   = 'Kelola Data Kos';
+$judul   = 'Kelola Data Kamar';
 
 include 'include/header.php';
 include 'include/upload.php';

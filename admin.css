@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fb;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 267px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #329BD0;
+    padding: 25px 16px;
+    overflow-y: auto;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    margin-bottom: 35px;
+    padding: 0 10px;
+}
+
+.brand i {
+    font-size: 28px;
+}
+
+.brand strong {
+    display: block;
+    font-size: 19px;
+}
+
+.brand small {
+    font-size: 13px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    min-height: 49px;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.aktif {
+    background: #2588B8;
+}
+
+/* KONTEN */
+.konten {
+    margin-left: 267px;
+    min-height: 100vh;
+    padding: 20px 30px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.isi-halaman {
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .konten {
+        margin-left: 210px;
+    }
+}

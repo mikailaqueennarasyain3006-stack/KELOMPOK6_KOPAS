@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #25243a;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 267px;
+    height: 100vh;
+    background: #329BD0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 16px;
+    overflow-y: auto;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    margin: 7px 12px 35px;
+}
+
+.logo i {
+    font-size: 30px;
+}
+
+.logo h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.logo p {
+    font-size: 14px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #2588B8;
+}
+
+/* KONTEN UTAMA */
+.content {
+    margin-left: 267px;
+    padding: 15px 32px 30px;
+    min-height: 100vh;
+}
+
+/* SELAMAT DATANG */
+.welcome {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.welcome span {
+    background: #329BD0;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+/* JUDUL */
+.header {
+    margin-bottom: 20px;
+}
+
+.header h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* ALERT */
+.alert {
+    background: #E0F3FA;
+    color: #176B8F;
+    padding: 13px 17px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+.form-card,
+.table-card {
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.form-card h3,
+.table-card h3 {
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dedee8;
+    border-radius: 9px;
+    background: #f8f7fc;
+    color: #25243a;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #329BD0;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group.full {
+    grid-column: span 2;
+}
+
+.form-button {
+    display: flex;
+    gap: 12px;
+    margin-top: 0;
+}
+
+.btn-primary,
+.btn-cancel {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #329BD0;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #176B8F;
+}
+
+.btn-cancel {
+    background: #eeeeee;
+    color: #333;
+}
+
+/* TABEL */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+    font-size: 14px;
+}
+
+thead {
+    background: #f8f7fc;
+}
+
+th {
+    padding: 17px 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+td {
+    padding: 19px 12px;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background: #fafcff;
+}
+
+.status {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.menunggu {
+    background: #fff1ce;
+    color: #ad7900;
+}
+
+.status.diterima {
+    background: #dcf5e9;
+    color: #25976c;
+}
+
+.status.ditolak {
+    background: #ffe1e3;
+    color: #d94b58;
+}
+
+/* TOMBOL AKSI */
+.aksi {
+    white-space: nowrap;
+}
+
+.btn-edit,
+.btn-delete {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 0 3px;
+}
+
+.btn-edit {
+    background: #E0F3FA;
+    color: #329BD0;
+}
+
+.btn-delete {
+    background: #ffe5e7;
+    color: #e45c66;
+}
+
+.btn-edit:hover {
+    background: #c7eaf8;
+}
+
+.btn-delete:hover {
+    background: #ffd0d5;
+}
+
+.empty {
+    padding: 30px;
+    color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .content {
+        margin-left: 210px;
+        padding: 15px 20px 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 75px;
+        padding: 20px 8px;
+    }
+
+    .logo div {
+        display: none;
+    }
+
+    .sidebar nav a {
+        font-size: 0;
+        justify-content: center;
+    }
+
+    .sidebar nav a i {
+        font-size: 20px;
+    }
+
+    .logo i {
+        font-size: 25px;
+    }
+
+    .content {
+        margin-left: 75px;
+        padding: 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: span 1;
+    }
+}
+.sidebar {
+    width: 267px;
+    height: 100vh;
+    background-color: #329BD0 !important;
+    padding: 25px 16px;
+    box-sizing: border-box;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    min-height: 49px;
+    padding: 15px;
+    box-sizing: border-box;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+.sidebar nav a.aktif,
+.sidebar nav a:hover {
+    background-color: #2588B8;
+}
+

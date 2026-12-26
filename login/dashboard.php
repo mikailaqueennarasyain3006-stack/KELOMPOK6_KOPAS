@@ -1,7 +1,7 @@
 <?php
 $halaman = 'dashboard';
 $judul   = 'Dashboard';
-include __DIR__ . '/include/header.php';
+include 'include/header.php';
 require_once __DIR__ . '/../koneksi.php';
 
 $total    = mysqli_fetch_row(mysqli_query($conn, "SELECT COUNT(*) FROM kos"))[0];
