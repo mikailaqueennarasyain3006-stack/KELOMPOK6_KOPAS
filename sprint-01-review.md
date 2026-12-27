@@ -1,8 +1,8 @@
 # Sprint Review — Sprint [01]
 
 - **Tim** · [Kelompok 6 – Kos Buk Yen]
-- **Periode sprint** · [Tanggal mulai – selesai]
-- **Tanggal review** · [Tanggal]
+- **Periode sprint** · [01-12-26 – 15-12-26]
+- **Tanggal review** · [15-12-26]
 - **Peserta** · [Zakia Salsabila – Scrum Master, Mikaila – Product Owner, Osha Alsra – Development Team, Yogi Tri Utomo – Development Team]
 - **Sprint Goal** · [Mengembangkan Sistem Informasi Kos Buk Yen dengan menyediakan informasi kamar kos serta fitur pengelolaan data kamar oleh admin.]
 - **Hasil Sprint Goal** · [Tercapai. Kelompok telah mengembangkan halaman informasi kos dan fitur pengelolaan data kamar, termasuk tambah, edit, dan hapus data kamar.]
