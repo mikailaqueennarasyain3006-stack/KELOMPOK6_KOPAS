@@ -2,13 +2,7 @@
 
 - **Tim** · [Kelompok 6 – Kos Buk Yen]
 - **Tanggal** · [Tanggal]
-- **Peserta** · Zakia Salsabila – Scrum Master
-
-Mikaila – Product Owner
-
-Osha Alsra – Development Team
-
-Yogi Tri Utomo – Development Team]
+- **Peserta** · Zakia Salsabila – Scrum Master Mikaila – Product Owner Osha Alsra – Development Team Yogi Tri Utomo – Development Team]
 
 ## Aksi dari sprint sebelumnya
 
