@@ -1,26 +1,32 @@
 # Sprint Retrospective — Sprint [01]
 
-- **Tim** · [Nama tim]
+- **Tim** · [Kelompok 6 – Kos Buk Yen]
 - **Tanggal** · [Tanggal]
-- **Peserta** · [Nama anggota Scrum Team yang hadir]
+- **Peserta** · Zakia Salsabila – Scrum Master
+
+Mikaila – Product Owner
+
+Osha Alsra – Development Team
+
+Yogi Tri Utomo – Development Team]
 
 ## Aksi dari sprint sebelumnya
 
 | Aksi | Hasil yang diamati | Keputusan |
 | --- | --- | --- |
-| [Aksi atau “Belum ada”] | [Hasil atau status] | [Lanjutkan, sesuaikan, atau selesai] |
+| [“Belum ada”] | [Sprint 1 merupakan sprint pertama, sehingga belum ada aksi dari sprint sebelumnya yang dapat dievaluasi] | [Lanjutkan] |
 
 ## Refleksi cara kerja tim
 
 | Temuan | Kejadian yang diamati | Dampak |
 | --- | --- | --- |
-| Pertahankan | [Praktik yang berjalan baik] | [Manfaat bagi tim] |
-| Perbaiki | [Kejadian yang menghambat tim] | [Dampak terhadap kolaborasi, waktu, atau kualitas] |
+| Pertahankan | [Anggota kelompok saling membantu ketika mengalami kesulitan coding] | [Pekerjaan menjadi lebih mudah diselesaikan] |
+| Perbaiki | [Komunikasi dan koordinasi antaranggota masih perlu ditingkatkan] | Beberapa pekerjaan membutuhkan waktu lebih lama] |
 
 ## Aksi perbaikan sprint berikutnya
 
 | Aksi yang disepakati | Penanggung jawab | Target | Cara memeriksa hasil | PBI Terkait |
 | --- | --- | --- | --- | --- |
-| [Perubahan cara kerja yang akan dicoba] | [Nama] | [Tanggal atau sprint] | [Indikator yang bisa diperiksa] | [ID PBI] |
+| [Meningkatkan komunikasi dan koordinasi kelompok] | [Seluruh anggota] | [Sprint 02] | [Memeriksa komunikasi dan perkembangan tugas setiap anggota] | [ID PBI] |
 
 <!-- Fokus pada kejadian dan proses kerja tim. -->
