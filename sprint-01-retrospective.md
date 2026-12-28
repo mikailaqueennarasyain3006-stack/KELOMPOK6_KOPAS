@@ -1,9 +1,8 @@
 # Sprint Retrospective — Sprint [01]
 
 - **Tim** · [Kelompok 6 – Kos Buk Yen]
-- **Tanggal** · [Tanggal]
-- **Peserta** · Zakia Salsabila – Scrum Master
-- Mikaila – Product Owner
+- **Tanggal** · [15 Desember 2026]
+- **Peserta** · Zakia Salsabila – Scrum Master | Mikaila – Product Owner
 - Osha Alsra – Development Team
 - Yogi Tri Utomo – Development Team]
 
