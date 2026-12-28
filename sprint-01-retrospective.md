@@ -2,9 +2,7 @@
 
 - **Tim** · [Kelompok 6 – Kos Buk Yen]
 - **Tanggal** · [15 Desember 2026]
-- **Peserta** · Zakia Salsabila – Scrum Master | Mikaila – Product Owner
-- Osha Alsra – Development Team
-- Yogi Tri Utomo – Development Team]
+- **Peserta** · Zakia Salsabila – Scrum Master | Mikaila – Product Owner | Osha Alsra – Development Team | Yogi Tri Utomo – Development Team]
 
 ## Aksi dari sprint sebelumnya
 
@@ -17,7 +15,7 @@
 | Temuan | Kejadian yang diamati | Dampak |
 | --- | --- | --- |
 | Pertahankan | [Anggota kelompok saling membantu ketika mengalami kesulitan coding] | [Pekerjaan menjadi lebih mudah diselesaikan] |
-| Perbaiki | [Komunikasi dan koordinasi antaranggota masih perlu ditingkatkan] | Beberapa pekerjaan membutuhkan waktu lebih lama] |
+| Perbaiki | [Komunikasi dan koordinasi antaranggota masih perlu ditingkatkan] | [Beberapa pekerjaan membutuhkan waktu lebih lama] |
 
 ## Aksi perbaikan sprint berikutnya
 
