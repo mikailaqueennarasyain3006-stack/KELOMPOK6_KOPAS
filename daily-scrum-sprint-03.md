@@ -1,8 +1,8 @@
 # Daily Scrum — Sprint 01
 
-- **Kelompok** · [Kode atau nama kelompok]
-- **Periode sprint** · [Tanggal mulai – selesai]
-- **Sprint Goal** · [Tujuan sprint]
+- **Kelompok** · [Kelompok 6 kopas]
+- **Periode sprint** · [16-12-2026 – 29-12-2026]
+- **Sprint Goal** · [Penyewa bisa registrasi, login, logout, memesan kos, melakukan transaksi, serta melihat tagihan dan riwayat transaksi.]
 
 Tambahkan satu baris setelah setiap sesi. Cantumkan nomor Issue atau ID PBI
 jika relevan. Isi “Tidak ada” jika tidak ada hambatan.
